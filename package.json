@@ -1,0 +1,15 @@
+{
+  "name": "onchain-aml-graph-explorer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Educational on-chain AML graph analysis dashboard for compliance research.",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "backend:dev": "cd backend && uvicorn main:app --reload --port 8000",
+    "generate:data": "cd backend && python scripts/generate_demo_data.py"
+  },
+  "workspaces": [
+    "frontend"
+  ]
+}
